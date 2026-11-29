@@ -94,6 +94,7 @@ Orca, Herder и Herdr требуют уточнения конкретного �
 
 - [Описание проекта для ChatGPT — до 3000 символов](docs/project-description.md)
 - [Объявление и предложение для портфолио](docs/offers/portfolio-offer.md)
+- [Второе объявление Авито: ИИ и автоматизация, четыре промпта](docs/offers/avito-ai-automation.md)
 - [Тексты и композиция сайта](docs/website-content.md)
 - [Каталог технологий](docs/technology-stack.md)
 - [Визуальное направление](docs/design/README.md)
